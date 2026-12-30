@@ -1,0 +1,16 @@
+[package]
+name = "DiskFlow"
+version = "1.0.0"
+edition = "2024"
+description = "DiskFlow — a native Windows disk usage browser with inline folder sizes"
+publish = false
+
+[profile.release]
+strip = true
+panic = "abort"
+
+[profile.dev]
+codegen-units = 1
+
+[profile.dev.build-override]
+codegen-units = 1
